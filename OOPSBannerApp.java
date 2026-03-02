@@ -2,7 +2,7 @@
  * OOPS Banner App
  * UC1: Print OOPS to Console
  *
- * @author Ananth
+ * @author Thoshik
  * @version 1.0
  */
 public class OOPSBannerApp {
