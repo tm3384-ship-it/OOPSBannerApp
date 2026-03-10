@@ -3,7 +3,7 @@
  * Using String.join() for better memory efficiency
  */
 
-public class OOPSBannerApp {
+public class OOPSBannerAppUc3 {
 
     public static void main(String[] args) {
 
