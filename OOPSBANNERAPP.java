@@ -1,7 +1,12 @@
+import java.util.HashMap;
+
 public class OOPSBANNERAPP {
 
-    static String[] O() {
-        return new String[]{
+    public static void main(String[] args) {
+
+        HashMap<Character, String[]> map = new HashMap<>();
+
+        map.put('O', new String[]{
             " ***** ",
             "*     *",
             "*     *",
@@ -9,11 +14,9 @@ public class OOPSBANNERAPP {
             "*     *",
             "*     *",
             " ***** "
-        };
-    }
+        });
 
-    static String[] P() {
-        return new String[]{
+        map.put('P', new String[]{
             "****** ",
             "*     *",
             "*     *",
@@ -21,11 +24,9 @@ public class OOPSBANNERAPP {
             "*      ",
             "*      ",
             "*      "
-        };
-    }
+        });
 
-    static String[] S() {
-        return new String[]{
+        map.put('S', new String[]{
             " ******",
             "*      ",
             "*      ",
@@ -33,18 +34,16 @@ public class OOPSBANNERAPP {
             "      *",
             "      *",
             "****** "
-        };
-    }
+        });
 
-    public static void main(String[] args) {
-
-        String[] o1 = O();
-        String[] o2 = O();
-        String[] p  = P();
-        String[] s  = S();
+        String word = "OOPS";
 
         for(int i = 0; i < 7; i++) {
-            System.out.println(o1[i] + "  " + o2[i] + "  " + p[i] + "  " + s[i]);
+            for(int j = 0; j < word.length(); j++) {
+                char ch = word.charAt(j);
+                System.out.print(map.get(ch)[i] + "  ");
+            }
+            System.out.println();
         }
     }
 }
